@@ -127,9 +127,9 @@ db/ → seed / data snapshots
 ## ⚙️ Installation
 
 ```bash
-git clone https://github.com/PashKo911/DD_SHOP.git
+git clone https://github.com/pkov-dev/DD_SHOP.git
 
-cd dd_shop
+cd DD_SHOP
 
 ## Client
 
@@ -158,7 +158,6 @@ See `.env.example` in each folder.
 
 ## 📌 Notes
 
-- Backend dev script and Docker dev entrypoint require alignment (uses `bin/www.mjs` currently)
 - MongoDB Atlas Search index is required for autocomplete functionality
 - Project is production-structured but optimized for portfolio demonstration
 
